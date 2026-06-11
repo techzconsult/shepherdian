@@ -1,0 +1,6 @@
+{
+  "name": "Batticaloa Education Initiative",
+  "description": "Free, values-based education for underprivileged and war-affected children in Batticaloa, Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
